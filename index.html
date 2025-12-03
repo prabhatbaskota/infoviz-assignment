@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youth Smoking and Drug Dataset</title>
+  <style>
+    body {
+      font-family: sans-serif;
+    }
+    .tooltip {
+      position: absolute;
+      background: white;
+      padding: 6px 10px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+      pointer-events: none;
+      opacity: 0;
+      font-size: 12px;
+    }
+    .heatmap-container {
+      display: flex;
+      gap: 50px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center">Youth Smoking and Drug Dataset Heatmaps</h1>
+
+  <div class="heatmap-container">
+    <div id="heatmap-drug"></div>
+    <div id="heatmap-smoke"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="./script.js"></script>
+
+</body>
+</html>
